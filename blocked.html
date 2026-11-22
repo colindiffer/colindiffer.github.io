@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Blocked</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f6f5f1; --fg: #1d1d1b; --muted: #6b6a66; --accent: #2b6a5a; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #121413; --fg: #ecebe6; --muted: #9a9993; --accent: #6fbfa9; } }
+  html, body { height: 100%; margin: 0; }
+  body { background: var(--bg); color: var(--fg); font: 18px/1.5 system-ui, sans-serif; display: grid; place-items: center; padding: 24px; box-sizing: border-box; }
+  main { max-width: 26rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 .5rem; }
+  p { margin: 0 0 1rem; color: var(--muted); }
+  .mark { width: 48px; height: 48px; border-radius: 12px; background: var(--accent); margin-bottom: 1.25rem; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true"></div>
+  <h1>That page is blocked</h1>
+  <p>You chose to block this on purpose. Take a breath, then get back to what you were doing.</p>
+  <p>Nothing about the page you tried to open was sent here.</p>
+</main>
+</body>
+</html>
